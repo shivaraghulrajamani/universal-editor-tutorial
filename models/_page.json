@@ -21,13 +21,7 @@
           "name": "keywords",
           "multi": true,
           "label": "Keywordsasd"
-        },
-		{
-		  "component": "aem-tag",
-		  "label": "AEM Tag Picker",
-		  "name": "cq:tags",
-		  "valueType": "string"
-		}
+        }
       ]
     }
   ]
