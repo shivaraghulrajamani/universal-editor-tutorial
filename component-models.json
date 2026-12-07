@@ -19,7 +19,7 @@
         "valueType": "string",
         "name": "keywords",
         "multi": true,
-        "label": "Keywordsd"
+        "label": "Keywordsasd"
       },
       {
         "component": "aem-tag",
